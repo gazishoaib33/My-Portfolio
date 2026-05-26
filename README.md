@@ -24,6 +24,7 @@ A modern, dark-themed personal portfolio website built to showcase my work as a 
 | **Disaster Damage Classification** | CNN pipeline to classify structural damage from satellite imagery | Python, TensorFlow, CNN, OpenCV | 82%+ |
 | **Loan Approval ML Pipeline** | End-to-end pipeline with Power BI dashboard for credit risk analysis | Python, Scikit-learn, Power BI | 85% |
 | **BizInsight AI** | AI-powered business intelligence assistant using NLP | Python, NLP, LLM, Power BI API | — |
+| **Local RAG Assistant** | Local Semantic Kernel + Ollama assistant with SQLite vector retrieval and grounded Q&A | C#, .NET, Semantic Kernel, Ollama, SQLite | — |
 
 ---
 
